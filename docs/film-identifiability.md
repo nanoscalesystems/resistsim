@@ -1,7 +1,6 @@
 # Step 3: what two clearing doses can identify
 
-This is a conditional sensitivity calculation, not a validated calibration.
-No resistsim defaults or website files change. Requires Step 1's evidence dataset
+This is a conditional sensitivity calculation, not a validated calibration. Requires Step 1's evidence dataset
 and calibration_consistency.py. Step 2 remains the separate solution-kinetics evidence.
 
 ## Evidence and scope

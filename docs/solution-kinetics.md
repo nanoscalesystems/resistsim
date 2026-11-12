@@ -24,7 +24,7 @@ Actual intermediate temperatures differ (89°C for monomer 1; 90.5°C for the ot
 
 Tests verify known synthetic Arrhenius data, rate normalization, approximate reproduction of published summaries, metadata and discrepancy handling. The 1% rate/half-life and 0.15 kcal/mol energy comparison tolerances are engineering regression tolerances for rounded tables, not experimental confidence intervals.
 
-No simulator source, film-rate defaults, exposure response, wheel or website is changed. The package's film k_ref is per normalized acid fraction, whereas solution k is per molar acid concentration. They cannot be substituted directly. Reproducing solution kinetics is not independent validation or EUV calibration.
+The package's film k_ref is per normalized acid fraction, whereas solution k is per molar acid concentration. They cannot be substituted directly. Reproducing solution kinetics is not independent validation or EUV calibration.
 
 ## Run from repository root
 

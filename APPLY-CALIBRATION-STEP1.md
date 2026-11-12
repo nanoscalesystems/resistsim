@@ -1,6 +1,6 @@
 # Apply calibration evidence step 1
 
-Prepared against public commit 2c55989673b46051b878b9acb185d78d0cb84adc and your matching resistsim(1).zip. Apply in the original Python repo, on research/calibration-consistency. No model source, dependencies, wheel, website or default parameters change.
+This step adds the 265 nm evidence dataset and a calibration consistency diagnostic.
 
 Files added:
 - data/experiments/liu2026_265nm_e0.json
