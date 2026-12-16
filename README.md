@@ -10,6 +10,14 @@ A browser interface for `resistsim` is available at <https://nanoscale.systems/r
 
 Maintained by [NanoScale.Systems](https://github.com/nanoscalesystems). Lead author: [Fazil (@phazyl)](https://github.com/phazyl).
 
+## Resist depth profiles
+
+[Compare reconstructed depth profiles](docs/depth-profile.md) from CSV or
+recompute fits from an exported JSON file. The depth analysis uses measured
+or synthetic signals and runs independently of the lateral process simulation.
+
+[Open the browser interface](https://nanoscale.systems/research/resistsim/simulator/#depth-profiles)
+
 ## Quick start
 
 From the repository root on Linux or macOS:
