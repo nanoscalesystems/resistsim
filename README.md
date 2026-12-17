@@ -10,6 +10,15 @@ A browser interface for `resistsim` is available at <https://nanoscale.systems/r
 
 Maintained by [NanoScale.Systems](https://github.com/nanoscalesystems). Lead author: [Fazil (@phazyl)](https://github.com/phazyl).
 
+## Continuous development
+
+[Explore film removal](docs/continuous-development.md) after exposure and bake.
+Compare the cleared width at the substrate with the existing threshold CD.
+The optional model assumes independent vertical columns and illustrative rates.
+It leaves the default threshold pipeline and its process windows unchanged.
+
+[Try the development model](https://nanoscale.systems/research/resistsim/simulator/#development)
+
 ## Resist depth profiles
 
 [Compare reconstructed depth profiles](docs/depth-profile.md) from CSV or
